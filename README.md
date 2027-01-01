@@ -1,4 +1,4 @@
-### Hi, I make small, practical apps for home
+### Hi, I make small, practical apps for home and travel
 
 I build tools I use myself, then clean them up and share them free, with easy setup and a demo you can try first.
 
